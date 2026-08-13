@@ -1,0 +1,19 @@
+# Python bytecode & cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Vector Store local database
+vector_db/
+chroma_db/
+
+# Environment variables & secrets
+.env
+
+# OS temporary files
+.DS_Store
+Thumbs.db

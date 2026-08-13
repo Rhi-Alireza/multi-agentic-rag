@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-ollama
+langgraph
+docling
+chromadb
+rank_bm25
+pydantic
+python-dotenv

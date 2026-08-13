@@ -1,0 +1,16 @@
+retriever:
+  file: "data/sample_document.pdf"  
+  headers_to_split_on:
+    - ["#", "Header 1"]
+    - ["##", "Header 2"]
+  load_documents: False
+  collection_name: rag-chroma-local
+  directory: vector_db
+  top_k: 3
+  top_k_compression: 3
+  embeddings_model: "nomic-embed-text" 
+
+llm:
+  provider: "ollama"
+  model: "phi3"
+  temperature: 0
